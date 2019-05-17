@@ -21,4 +21,4 @@
 <br>This is a defibrillator.
 
 ![](https://cdn.discordapp.com/attachments/206390709371142144/578965079207444502/unknown.png)
-<br>This is a medical analyzer which shows damage data.
+<br>This is a handheld medical analyzer which shows damage data.
