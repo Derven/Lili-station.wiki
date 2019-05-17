@@ -2,7 +2,7 @@
 
 ## Building
 ![](https://cdn.discordapp.com/attachments/206390709371142144/578969391132311612/unknown.png)
-<br>You can find most constructions in two autolathes on the image above (small one is for tiles, larger one is for constructions). To build a construction, click on a construction item in your hand.
+<br>You can find most constructions in two autolathes on the image above (small one is for tiles, larger one is for other constructions, like tables). To build a construction, click on a construction item in your hand.
 To build walls and windows, click on the metal or glass in your hand and then on nearby tile.<br>
 ![](https://cdn.discordapp.com/attachments/206390709371142144/578970404572626974/unknown.png)
 This is a vending machine from which you can get metal and glass.
