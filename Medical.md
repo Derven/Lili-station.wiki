@@ -9,7 +9,7 @@
 ## Chemicals
 * Tramadol - heals internal organs.
 * Nutriment - stimulates blood regeneration.
-* Epinephrine - strong heart stimulant.
+* Epinephrine - powerful heart stimulant.
 * Kelotane - heals burn damage.
 * Tricordrazine - heals brute damage.
 
