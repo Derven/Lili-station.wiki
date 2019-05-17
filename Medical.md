@@ -4,7 +4,7 @@
 
 ## Sleepers
 ![sleepers](https://cdn.discordapp.com/attachments/206390709371142144/578961465814417409/unknown.png)
-save you from burns and brute damage
+save you from burns and brute damage. Just click on it.
 
 ## Chemicals
 * tramadol - heal inner organs
