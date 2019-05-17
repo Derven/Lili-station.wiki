@@ -15,10 +15,10 @@
 
 ## emergency equipment
 ![](https://cdn.discordapp.com/attachments/206390709371142144/578963695795961876/unknown.png)
-Blood transfusion machine. Bed with "In" - a patient, other bed - donor. Both should be lying down.
+<br>Blood transfusion machine. Bed with "In" - a patient, other bed - donor. Both should be lying down.
 
 ![](https://cdn.discordapp.com/attachments/206390709371142144/578963956261978122/unknown.png)
-Defibrillator
+<br>Defibrillator
 
 ![](https://cdn.discordapp.com/attachments/206390709371142144/578965079207444502/unknown.png)
-Med analyzer. Shows part of the damage.
+<br>Med analyzer. Shows part of the damage.
