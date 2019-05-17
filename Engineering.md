@@ -2,7 +2,7 @@
 
 ## Building
 ![](https://cdn.discordapp.com/attachments/206390709371142144/578969391132311612/unknown.png)
-<br>Most of the construction you will find in autolathe.To build you need to click on the workpiece in his hand.
+<br>Most of the construction you will find in autolathe.To build you need to click on the construction in your hand.
 To build walls and windows you need to click on the metal or glass in your hand.
 ![](https://cdn.discordapp.com/attachments/206390709371142144/578970404572626974/unknown.png)
 Metal and glass you find here.
