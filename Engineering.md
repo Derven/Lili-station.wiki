@@ -39,4 +39,5 @@ Vending machines in this room contain pre-built chips and tools.
 ## Radio
 ![](https://cdn.discordapp.com/attachments/206390709371142144/578999657330638848/unknown.png)
 <br>This is a main radio handler. You can change channels on intercoms by clicking on them.
+
 Brown-colored boxes mounted on walls are intercoms.
