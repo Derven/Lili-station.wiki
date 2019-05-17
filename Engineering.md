@@ -18,3 +18,6 @@ Metal and glass you find here.
 Remote for scrubbers and vents.
 ![](https://cdn.discordapp.com/attachments/206390709371142144/578972852431093770/unknown.png)
 Atmos analyzer.
+
+## Power
+APC's takes energy from the SMES and distributes to machinery (wireless device). Solars generate energy and give it to the APC.
