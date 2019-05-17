@@ -12,7 +12,7 @@ Metal and glass you find here.
 * A screwdriver can be used to twist the energy supplied to the lamps and the APC.
 * The wrench can unscrew/fasten some structures.
 
-## setting the atmosphere
+## Setting the atmosphere
 ![](https://cdn.discordapp.com/attachments/206390709371142144/578972317330178074/unknown.png)
 ![](https://cdn.discordapp.com/attachments/206390709371142144/578972523199463465/unknown.png)
 Remote for scrubbers and vents.
