@@ -21,3 +21,12 @@ Atmos analyzer.
 
 ## Power
 APC's takes energy from the SMES and distributes to machinery (wireless device). Solars generate energy and give it to the APC.
+
+## Electronics
+![](https://cdn.discordapp.com/attachments/206390709371142144/578998769140498433/unknown.png)
+This is a place where it is possible to make your own chip and embed it in a robot or some kind of machinery.
+Floppy disks contain an AI program. Can be installed in bots.
+
+## Radio
+![](https://cdn.discordapp.com/attachments/206390709371142144/578999657330638848/unknown.png)
+Main radio handler. Intercoms can change the channel by clicking on them.
