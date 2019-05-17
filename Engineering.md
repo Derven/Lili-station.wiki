@@ -29,4 +29,4 @@ Floppy disks contain an AI program. Can be installed in bots.
 
 ## Radio
 ![](https://cdn.discordapp.com/attachments/206390709371142144/578999657330638848/unknown.png)
-Main radio handler. Intercoms can change the channel by clicking on them.
+<br>Main radio handler. Intercoms can change the channel by clicking on them.
