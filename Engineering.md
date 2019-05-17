@@ -24,7 +24,7 @@ APC's takes energy from the SMES and distributes to machinery (wireless device).
 
 ## Electronics
 ![](https://cdn.discordapp.com/attachments/206390709371142144/578998769140498433/unknown.png)
-This is a place where it is possible to make your own chip and embed it in a robot or some kind of machinery.
+<br>This is a place where it is possible to make your own chip and embed it in a robot or some kind of machinery.
 Floppy disks contain an AI program. Can be installed in bots.
 
 ## Radio
