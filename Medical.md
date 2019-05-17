@@ -4,21 +4,21 @@
 
 ## Sleepers
 ![sleepers](https://cdn.discordapp.com/attachments/206390709371142144/578961465814417409/unknown.png)
-<br>save you from burns and brute damage. Just click on it.
+<br>They heal burn and brute damage. Click on it to use.
 
 ## Chemicals
-* tramadol - heal inner organs
-* nutriment - stimulate blood regeneration
-* epinephrine - strong heart stimulation
-* kelotane - save you from burns
-* tricordrazine - save you from brute damage
+* Tramadol - heals internal organs.
+* Nutriment - stimulates blood regeneration.
+* Epinephrine - strong heart stimulant.
+* Kelotane - heals burn damage.
+* Tricordrazine - heals brute damage.
 
 ## Emergency equipment
 ![](https://cdn.discordapp.com/attachments/206390709371142144/578963695795961876/unknown.png)
-<br>Blood transfusion machine. Bed with "In" - a patient, other bed - donor. Both should be lying down.
+<br>This is a blood transfusion machine. To use it, put a patient onto bed with "In" on it, and a donor on the other bed. Both should be lying down.
 
 ![](https://cdn.discordapp.com/attachments/206390709371142144/578963956261978122/unknown.png)
-<br>Defibrillator
+<br>This is a defibrillator.
 
 ![](https://cdn.discordapp.com/attachments/206390709371142144/578965079207444502/unknown.png)
-<br>Med analyzer. Shows part of the damage.
+<br>This is a medical analyzer which shows damage data.
