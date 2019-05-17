@@ -13,7 +13,7 @@
 * kelotane - save you from burns
 * tricordrazine - save you from brute damage
 
-## emergency equipment
+## Emergency equipment
 ![](https://cdn.discordapp.com/attachments/206390709371142144/578963695795961876/unknown.png)
 <br>Blood transfusion machine. Bed with "In" - a patient, other bed - donor. Both should be lying down.
 
