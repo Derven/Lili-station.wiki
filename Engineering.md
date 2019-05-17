@@ -16,10 +16,10 @@ This is a vending machine from which you can get metal and glass.
 ![](https://cdn.discordapp.com/attachments/206390709371142144/578972317330178074/unknown.png)
 
 ![](https://cdn.discordapp.com/attachments/206390709371142144/578972523199463465/unknown.png)
-This is a remote for scrubbers and vents.
+This is a handheld remote for scrubbers and vents.
 
 ![](https://cdn.discordapp.com/attachments/206390709371142144/578972852431093770/unknown.png)
-This is an atmospherics analyzer.
+This is a handheld atmospherics analyzer.
 
 ## Power
 APCs take power from the SMES and distribute it to machinery (wireless devices). Solars generate power and distribute it to APCs.
