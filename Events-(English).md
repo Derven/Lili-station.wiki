@@ -7,7 +7,7 @@ Everyone becomes slightly drunk.
 Power turns off for a short time.
 
 ## Communications Blackout
-Обработчик радиосигналов вырубается. Но его можно запустить вручную.
+Radio communication processor shuts down, but can be turned on manually.
 
 ## Space Vines
 Vines which block sight and movement, harmless but unpleasant.
