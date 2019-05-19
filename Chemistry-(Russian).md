@@ -7,7 +7,7 @@
 Вот список действующих рецептов:
 <br>
 * flash = aluminium + potassium + sulfur + chlorine
-* explosion = potassium + water(Don't do it please)
+* explosion = potassium + water (Пожалуйста, не надо этого делать)
 * chemsmoke = potassium + sugar + phosphorus + any shit
 * lexorin = plasma + hydrogen + nitrogen
 * cheese = milk + vomit
