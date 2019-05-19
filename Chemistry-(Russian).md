@@ -8,7 +8,7 @@
 <br>
 * flash = aluminium + potassium + sulfur + chlorine
 * explosion = potassium + water (Пожалуйста, не надо этого делать)
-* chemsmoke = potassium + sugar + phosphorus + any shit
+* chemsmoke = potassium + sugar + phosphorus + любое говно
 * lexorin = plasma + hydrogen + nitrogen
 * cheese = milk + vomit
 * synthflesh = blood + carbon
